@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
 const BRAND = 'crack';
-const CA = '5zM4WcLyTXFRX4pjqafUNYpgtV2FHuCXABB6bBX5pump';
+const CA = '38GvBPn2qqFaDsFXcZ4PBTHG5BpzogJuFF6hGePNpump';
 const LOGO = '/logo.png';
 const REFRESH_MS = 12_000;
 const X_URL = 'https://x.com/crackonpump';
